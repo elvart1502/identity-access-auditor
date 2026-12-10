@@ -1,0 +1,24 @@
+user_id,app,rule,approved_by,reason,expires_on
+svc_batch_01,ERP,orphan,IT Operations,Service account for nightly batch jobs,2027-06-30
+svc_batch_02,ERP,orphan,IT Operations,Service account for nightly batch jobs,2027-06-30
+svc_batch_03,ERP,orphan,IT Operations,Service account for nightly batch jobs,2027-06-30
+svc_batch_04,ERP,orphan,IT Operations,Service account for nightly batch jobs,2027-06-30
+svc_batch_05,ERP,orphan,IT Operations,Service account for nightly batch jobs,2027-06-30
+svc_batch_06,ERP,orphan,IT Operations,Service account for nightly batch jobs,2027-06-30
+svc_batch_07,ERP,orphan,IT Operations,Service account for nightly batch jobs,2027-06-30
+svc_batch_08,ERP,orphan,IT Operations,Service account for nightly batch jobs,2027-06-30
+svc_batch_09,ERP,orphan,IT Operations,Service account for nightly batch jobs,2027-06-30
+svc_batch_10,ERP,orphan,IT Operations,Service account for nightly batch jobs,2027-06-30
+E0066,Payments,sod_conflict,Controller,Compensating control: dual approval over $10k,2027-06-30
+E0182,Payments,sod_conflict,Controller,Compensating control: dual approval over $10k,2027-06-30
+E0249,Payments,sod_conflict,Controller,Compensating control: dual approval over $10k,2027-06-30
+E0255,Payments,sod_conflict,Controller,Compensating control: dual approval over $10k,2027-06-30
+E0288,Payments,sod_conflict,Controller,Approval expired before review,2026-06-30
+E0130,AdminConsole,excess_admin,CIO,Temporary admin for system migration,2027-03-31
+E0152,AdminConsole,excess_admin,CIO,Temporary admin for system migration,2027-03-31
+E0323,AdminConsole,excess_admin,CIO,Temporary admin for system migration,2027-03-31
+E0041,*,dormant,HR and manager,"Approved extended leave, returns in 2027",2027-06-30
+E0365,*,dormant,HR and manager,"Approved extended leave, returns in 2027",2027-06-30
+E0155,*,dormant,HR and manager,"Approved extended leave, returns in 2027",2027-06-30
+E0028,*,dormant,HR and manager,"Approved extended leave, returns in 2027",2027-06-30
+E0059,*,dormant,HR and manager,"Approved extended leave, returns in 2027",2027-06-30

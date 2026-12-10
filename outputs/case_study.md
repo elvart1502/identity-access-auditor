@@ -18,10 +18,18 @@ Synthetic only: 500 employees (about 10 percent terminated in the last year) and
 - It shows the rules work as designed on data built to contain the issues.
 - It does not show accuracy on a real company's data. Real reviews need context such as approved exceptions, role changes, and service accounts.
 
-## Next steps
-- Add an exceptions file for approved admin and SoD cases.
-- Test on a second, noisier synthetic dataset with false-positive traps (for example, a recent transfer).
-- Build a shareable demo page from the summary and findings.
+## Noisy-data test and exceptions
+To test whether the rules can be trusted on messier data, I built a second synthetic dataset (1,577 accounts) with six kinds of false-positive traps: service accounts with no HR record, approved SoD conflicts, an expired SoD approval, approved admin rights, employees on approved leave, and employees on leave with no approval.
+
+- Without exceptions, the agent produced 153 findings. Of these, 33 were false positives from the 22 legitimate trap cases.
+- The agent now takes an approved-exceptions file. Each exception needs an approver and an expiry date, and it applies to one user and rule, or to all apps. Suppressed findings are written to `suppressed.csv` as audit evidence.
+- With exceptions, all 33 false positives were suppressed. The expired approval still flags, and so do the unapproved cases.
+- Nine automated tests check the clean results (116 findings, all planted issues found), input validation, and the exception behavior.
+
+## Limits that remain
+- The test data is still synthetic and I designed the traps, so the tests show the logic works as intended, not how it performs on real exports.
+- Exceptions are only as good as the approvals entered. The agent checks that an approver and an expiry date exist, but it does not verify them.
+- The next step would be connecting to an export from a real identity platform.
 
 ## Resume bullet (use only after the demo is live)
 Built a Python identity governance audit that flags orphaned, leaver, segregation-of-duties, excess-admin, and dormant access across 1,567 synthetic accounts, with a remediation action for each of 116 findings.

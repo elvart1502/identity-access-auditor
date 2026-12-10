@@ -63,7 +63,16 @@ agent/access_review_agent.py  repeatable review pipeline
 PLAN.md                    scope and design
 ```
 
-## Next steps
+## Exceptions and noisy-data tests
 
-- Add an exceptions file for approved admin and SoD cases
-- Test on noisier synthetic data with false-positive traps (for example, a legitimate transfer)
+Approved exceptions (`data/noisy/exceptions.csv`) suppress known-legitimate findings. Each one needs an approver and an expiry date. Suppressed findings are written to `suppressed.csv` as audit evidence.
+
+```bash
+python3 scripts/make_noisy_dataset.py    # noisy data with six kinds of false-positive traps
+python3 agent/access_review_agent.py --hr data/noisy/hr_feed.csv \
+    --access data/noisy/app_access.csv --exceptions data/noisy/exceptions.csv \
+    --out runs/noisy --as-of 2026-12-06
+python3 -m unittest discover -s tests -v  # 9 tests
+```
+
+On the noisy data, the raw run has 33 false positives from legitimate cases. With exceptions, all of them are suppressed, while expired and unapproved cases are still flagged.

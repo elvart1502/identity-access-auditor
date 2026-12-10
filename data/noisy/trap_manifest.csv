@@ -1,0 +1,35 @@
+user_id,app,rule,expected,trap
+svc_batch_01,ERP,orphan,suppress,service account
+svc_batch_02,ERP,orphan,suppress,service account
+svc_batch_03,ERP,orphan,suppress,service account
+svc_batch_04,ERP,orphan,suppress,service account
+svc_batch_05,ERP,orphan,suppress,service account
+svc_batch_06,ERP,orphan,suppress,service account
+svc_batch_07,ERP,orphan,suppress,service account
+svc_batch_08,ERP,orphan,suppress,service account
+svc_batch_09,ERP,orphan,suppress,service account
+svc_batch_10,ERP,orphan,suppress,service account
+E0066,Payments,sod_conflict,suppress,approved SoD exception
+E0182,Payments,sod_conflict,suppress,approved SoD exception
+E0249,Payments,sod_conflict,suppress,approved SoD exception
+E0255,Payments,sod_conflict,suppress,approved SoD exception
+E0288,Payments,sod_conflict,flag,expired exception
+E0356,Payments,sod_conflict,flag,unapproved SoD
+E0394,Payments,sod_conflict,flag,unapproved SoD
+E0413,Payments,sod_conflict,flag,unapproved SoD
+E0422,Payments,sod_conflict,flag,unapproved SoD
+E0456,Payments,sod_conflict,flag,unapproved SoD
+E0130,AdminConsole,excess_admin,suppress,approved admin exception
+E0152,AdminConsole,excess_admin,suppress,approved admin exception
+E0323,AdminConsole,excess_admin,suppress,approved admin exception
+E0349,AdminConsole,excess_admin,flag,unapproved admin
+E0396,AdminConsole,excess_admin,flag,unapproved admin
+E0456,AdminConsole,excess_admin,flag,unapproved admin
+E0041,*,dormant,suppress,approved leave
+E0365,*,dormant,suppress,approved leave
+E0155,*,dormant,suppress,approved leave
+E0028,*,dormant,suppress,approved leave
+E0059,*,dormant,suppress,approved leave
+E0312,*,dormant,flag,on leave with no approval
+E0297,*,dormant,flag,on leave with no approval
+E0049,*,dormant,flag,on leave with no approval

@@ -122,6 +122,41 @@ def evaluate(hr_rows, acc_rows, as_of):
     return findings
 
 
+EXCEPTION_COLUMNS = ["user_id", "app", "rule", "approved_by", "reason", "expires_on"]
+
+
+def load_exceptions(path):
+    """Read approved exceptions. app may be '*' to cover every app for that user and rule."""
+    cols, rows = load_csv(path)
+    missing = [c for c in EXCEPTION_COLUMNS if c not in cols]
+    if missing:
+        raise ValueError(f"exceptions file is missing columns: {', '.join(missing)}")
+    for i, row in enumerate(rows, start=2):
+        try:
+            date.fromisoformat(row["expires_on"])
+        except ValueError:
+            raise ValueError(f"exceptions row {i}: expires_on must be YYYY-MM-DD, got {row['expires_on']!r}")
+        if not row["approved_by"].strip():
+            raise ValueError(f"exceptions row {i}: approved_by is required")
+    return rows
+
+
+def apply_exceptions(findings, exceptions, as_of):
+    """Split findings into (kept, suppressed). Only approved, unexpired exceptions suppress."""
+    kept, suppressed = [], []
+    for f in findings:
+        match = next((e for e in exceptions
+                      if e["user_id"] == f["user_id"] and e["rule"] == f["rule"]
+                      and e["app"] in ("*", f["app"])
+                      and as_of <= date.fromisoformat(e["expires_on"])), None)
+        if match:
+            suppressed.append({**f, "approved_by": match["approved_by"],
+                               "reason": match["reason"], "expires_on": match["expires_on"]})
+        else:
+            kept.append(f)
+    return kept, suppressed
+
+
 def prioritize(findings):
     per_user = Counter(f["user_id"] for f in findings)
     for f in findings:
@@ -168,6 +203,7 @@ def main(argv=None):
     p.add_argument("--access", required=True, help="application-access CSV")
     p.add_argument("--out", required=True, help="output folder")
     p.add_argument("--as-of", default="2026-12-06", help="review date, YYYY-MM-DD")
+    p.add_argument("--exceptions", help="optional approved-exceptions CSV")
     args = p.parse_args(argv)
 
     try:
@@ -187,9 +223,29 @@ def main(argv=None):
 
     findings = evaluate(hr_rows, acc_rows, as_of)
     log("evaluate", f"{len(findings)} findings across five rules")
+    suppressed = []
+    if args.exceptions:
+        try:
+            exceptions = load_exceptions(args.exceptions)
+        except ValueError as e:
+            print(f"Stopped: {e}", file=sys.stderr)
+            return 1
+        findings, suppressed = apply_exceptions(findings, exceptions, as_of)
+        log("exceptions", f"{len(exceptions)} listed; suppressed {len(suppressed)} findings with a valid approval")
+        if suppressed:
+            os.makedirs(args.out, exist_ok=True)
+            with open(os.path.join(args.out, "suppressed.csv"), "w", newline="") as f:
+                w = csv.DictWriter(f, fieldnames=list(suppressed[0].keys()), extrasaction="ignore")
+                w.writeheader()
+                w.writerows(suppressed)
     findings = prioritize(findings)
     log("prioritize", "sorted high severity first, then by findings per user")
     counts, users, high = report(findings, len(acc_rows), args.out, as_of)
+    if suppressed:
+        with open(os.path.join(args.out, "review_memo.md"), "a") as f:
+            f.write("\n## Suppressed by approved exceptions\n\n")
+            f.write(f"{len(suppressed)} findings were suppressed by approved, unexpired exceptions. "
+                    "They are listed in suppressed.csv as audit evidence.\n")
     log("report", f"wrote {args.out}/findings.csv and review_memo.md ({high} high severity, {users} users)")
     return 0
 

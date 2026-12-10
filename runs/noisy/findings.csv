@@ -1,0 +1,121 @@
+user_id,app,rule,severity,detail,recommended_action
+E0456,AdminConsole,excess_admin,high,Admin role in Operations,Confirm the business need for admin rights outside IT; downgrade if unjustified.
+E0005,VPN,leaver_enabled,high,Terminated 120 days ago; still enabled; last login 2026-08-20,Disable the account now; review logins after the termination date.
+E0167,Email,leaver_enabled,high,Terminated 143 days ago; still enabled; last login 2026-08-05,Disable the account now; review logins after the termination date.
+E0252,CRM,leaver_enabled,high,Terminated 127 days ago; still enabled; last login 2026-08-12,Disable the account now; review logins after the termination date.
+E0280,CRM,leaver_enabled,high,Terminated 231 days ago; still enabled; last login 2026-05-02,Disable the account now; review logins after the termination date.
+E0287,VPN,leaver_enabled,high,Terminated 98 days ago; still enabled; last login 2026-09-06,Disable the account now; review logins after the termination date.
+E0348,Email,leaver_enabled,high,Terminated 345 days ago; still enabled; last login 2026-01-02,Disable the account now; review logins after the termination date.
+E0416,CRM,leaver_enabled,high,Terminated 167 days ago; still enabled; last login 2026-06-29,Disable the account now; review logins after the termination date.
+E0425,VPN,leaver_enabled,high,Terminated 239 days ago; still enabled; last login 2026-04-30,Disable the account now; review logins after the termination date.
+E0456,Payments,sod_conflict,high,Holds both Vendor_Create and Payment_Approve,Remove one conflicting role or add a documented compensating control.
+E0349,AdminConsole,excess_admin,high,Admin role in Operations,Confirm the business need for admin rights outside IT; downgrade if unjustified.
+E0396,AdminConsole,excess_admin,high,Admin role in Sales,Confirm the business need for admin rights outside IT; downgrade if unjustified.
+E0006,VPN,leaver_enabled,high,Terminated 102 days ago; still enabled; last login 2026-09-08,Disable the account now; review logins after the termination date.
+E0253,Email,leaver_enabled,high,Terminated 79 days ago; still enabled; last login 2026-10-04,Disable the account now; review logins after the termination date.
+E0307,VPN,leaver_enabled,high,Terminated 28 days ago; still enabled; last login 2026-11-24,Disable the account now; review logins after the termination date.
+E0359,VPN,leaver_enabled,high,Terminated 46 days ago; still enabled; last login 2026-10-24,Disable the account now; review logins after the termination date.
+contractor_01,CRM,orphan,high,No matching HR record,Confirm owner; disable the account if there is no active business need.
+contractor_02,ERP,orphan,high,No matching HR record,Confirm owner; disable the account if there is no active business need.
+contractor_03,VPN,orphan,high,No matching HR record,Confirm owner; disable the account if there is no active business need.
+contractor_04,Payments,orphan,high,No matching HR record,Confirm owner; disable the account if there is no active business need.
+contractor_05,ERP,orphan,high,No matching HR record,Confirm owner; disable the account if there is no active business need.
+contractor_06,VPN,orphan,high,No matching HR record,Confirm owner; disable the account if there is no active business need.
+contractor_07,VPN,orphan,high,No matching HR record,Confirm owner; disable the account if there is no active business need.
+contractor_08,CRM,orphan,high,No matching HR record,Confirm owner; disable the account if there is no active business need.
+E0288,Payments,sod_conflict,high,Holds both Vendor_Create and Payment_Approve,Remove one conflicting role or add a documented compensating control.
+E0356,Payments,sod_conflict,high,Holds both Vendor_Create and Payment_Approve,Remove one conflicting role or add a documented compensating control.
+E0394,Payments,sod_conflict,high,Holds both Vendor_Create and Payment_Approve,Remove one conflicting role or add a documented compensating control.
+E0413,Payments,sod_conflict,high,Holds both Vendor_Create and Payment_Approve,Remove one conflicting role or add a documented compensating control.
+E0422,Payments,sod_conflict,high,Holds both Vendor_Create and Payment_Approve,Remove one conflicting role or add a documented compensating control.
+E0049,ERP,dormant,medium,Last login 150 days ago,"Disable, or get owner justification; flag for the next access review."
+E0049,CRM,dormant,medium,Last login 150 days ago,"Disable, or get owner justification; flag for the next access review."
+E0049,Payments,dormant,medium,Last login 150 days ago,"Disable, or get owner justification; flag for the next access review."
+E0049,Email,dormant,medium,Last login 150 days ago,"Disable, or get owner justification; flag for the next access review."
+E0297,CRM,dormant,medium,Last login 150 days ago,"Disable, or get owner justification; flag for the next access review."
+E0297,Email,dormant,medium,Last login 150 days ago,"Disable, or get owner justification; flag for the next access review."
+E0297,Payments,dormant,medium,Last login 150 days ago,"Disable, or get owner justification; flag for the next access review."
+E0297,ERP,dormant,medium,Last login 150 days ago,"Disable, or get owner justification; flag for the next access review."
+E0312,VPN,dormant,medium,Last login 150 days ago,"Disable, or get owner justification; flag for the next access review."
+E0312,ERP,dormant,medium,Last login 150 days ago,"Disable, or get owner justification; flag for the next access review."
+E0312,CRM,dormant,medium,Last login 150 days ago,"Disable, or get owner justification; flag for the next access review."
+E0005,VPN,dormant,medium,Last login 108 days ago,"Disable, or get owner justification; flag for the next access review."
+E0151,ERP,dormant,medium,Last login 244 days ago,"Disable, or get owner justification; flag for the next access review."
+E0151,CRM,dormant,medium,Last login 356 days ago,"Disable, or get owner justification; flag for the next access review."
+E0167,Email,dormant,medium,Last login 123 days ago,"Disable, or get owner justification; flag for the next access review."
+E0242,Email,dormant,medium,Last login 335 days ago,"Disable, or get owner justification; flag for the next access review."
+E0242,VPN,dormant,medium,Last login 347 days ago,"Disable, or get owner justification; flag for the next access review."
+E0252,CRM,dormant,medium,Last login 116 days ago,"Disable, or get owner justification; flag for the next access review."
+E0280,CRM,dormant,medium,Last login 218 days ago,"Disable, or get owner justification; flag for the next access review."
+E0287,VPN,dormant,medium,Last login 91 days ago,"Disable, or get owner justification; flag for the next access review."
+E0336,ERP,dormant,medium,Last login 397 days ago,"Disable, or get owner justification; flag for the next access review."
+E0336,CRM,dormant,medium,Last login 240 days ago,"Disable, or get owner justification; flag for the next access review."
+E0348,Email,dormant,medium,Last login 338 days ago,"Disable, or get owner justification; flag for the next access review."
+E0370,CRM,dormant,medium,Last login 271 days ago,"Disable, or get owner justification; flag for the next access review."
+E0370,VPN,dormant,medium,Last login 350 days ago,"Disable, or get owner justification; flag for the next access review."
+E0416,CRM,dormant,medium,Last login 160 days ago,"Disable, or get owner justification; flag for the next access review."
+E0418,VPN,dormant,medium,Last login 281 days ago,"Disable, or get owner justification; flag for the next access review."
+E0418,CRM,dormant,medium,Last login 286 days ago,"Disable, or get owner justification; flag for the next access review."
+E0425,VPN,dormant,medium,Last login 220 days ago,"Disable, or get owner justification; flag for the next access review."
+E0457,ERP,dormant,medium,Last login 299 days ago,"Disable, or get owner justification; flag for the next access review."
+E0457,Email,dormant,medium,Last login 223 days ago,"Disable, or get owner justification; flag for the next access review."
+E0011,Payments,dormant,medium,Last login 139 days ago,"Disable, or get owner justification; flag for the next access review."
+E0012,Payments,dormant,medium,Last login 379 days ago,"Disable, or get owner justification; flag for the next access review."
+E0016,CRM,dormant,medium,Last login 154 days ago,"Disable, or get owner justification; flag for the next access review."
+E0021,CRM,dormant,medium,Last login 324 days ago,"Disable, or get owner justification; flag for the next access review."
+E0033,VPN,dormant,medium,Last login 246 days ago,"Disable, or get owner justification; flag for the next access review."
+E0038,ERP,dormant,medium,Last login 255 days ago,"Disable, or get owner justification; flag for the next access review."
+E0039,Payments,dormant,medium,Last login 180 days ago,"Disable, or get owner justification; flag for the next access review."
+E0062,VPN,dormant,medium,Last login 144 days ago,"Disable, or get owner justification; flag for the next access review."
+E0068,CRM,dormant,medium,Last login 358 days ago,"Disable, or get owner justification; flag for the next access review."
+E0087,Email,dormant,medium,Last login 176 days ago,"Disable, or get owner justification; flag for the next access review."
+E0091,Email,dormant,medium,Last login 338 days ago,"Disable, or get owner justification; flag for the next access review."
+E0098,CRM,dormant,medium,Last login 193 days ago,"Disable, or get owner justification; flag for the next access review."
+E0105,VPN,dormant,medium,Last login 326 days ago,"Disable, or get owner justification; flag for the next access review."
+E0106,VPN,dormant,medium,Last login 369 days ago,"Disable, or get owner justification; flag for the next access review."
+E0129,ERP,dormant,medium,Last login 175 days ago,"Disable, or get owner justification; flag for the next access review."
+E0132,Payments,dormant,medium,Last login 109 days ago,"Disable, or get owner justification; flag for the next access review."
+E0137,ERP,dormant,medium,Last login 115 days ago,"Disable, or get owner justification; flag for the next access review."
+E0163,Payments,dormant,medium,Last login 290 days ago,"Disable, or get owner justification; flag for the next access review."
+E0164,VPN,dormant,medium,Last login 186 days ago,"Disable, or get owner justification; flag for the next access review."
+E0169,VPN,dormant,medium,Last login 209 days ago,"Disable, or get owner justification; flag for the next access review."
+E0174,CRM,dormant,medium,Last login 103 days ago,"Disable, or get owner justification; flag for the next access review."
+E0179,Email,dormant,medium,Last login 399 days ago,"Disable, or get owner justification; flag for the next access review."
+E0182,Payments,dormant,medium,Last login 349 days ago,"Disable, or get owner justification; flag for the next access review."
+E0183,CRM,dormant,medium,Last login 317 days ago,"Disable, or get owner justification; flag for the next access review."
+E0194,ERP,dormant,medium,Last login 224 days ago,"Disable, or get owner justification; flag for the next access review."
+E0211,Email,dormant,medium,Last login 243 days ago,"Disable, or get owner justification; flag for the next access review."
+E0216,ERP,dormant,medium,Last login 292 days ago,"Disable, or get owner justification; flag for the next access review."
+E0219,CRM,dormant,medium,Last login 141 days ago,"Disable, or get owner justification; flag for the next access review."
+E0223,VPN,dormant,medium,Last login 324 days ago,"Disable, or get owner justification; flag for the next access review."
+E0229,Email,dormant,medium,Last login 114 days ago,"Disable, or get owner justification; flag for the next access review."
+E0244,VPN,dormant,medium,Last login 114 days ago,"Disable, or get owner justification; flag for the next access review."
+E0261,CRM,dormant,medium,Last login 165 days ago,"Disable, or get owner justification; flag for the next access review."
+E0265,Email,dormant,medium,Last login 264 days ago,"Disable, or get owner justification; flag for the next access review."
+E0300,Email,dormant,medium,Last login 113 days ago,"Disable, or get owner justification; flag for the next access review."
+E0309,ERP,dormant,medium,Last login 91 days ago,"Disable, or get owner justification; flag for the next access review."
+E0330,ERP,dormant,medium,Last login 267 days ago,"Disable, or get owner justification; flag for the next access review."
+E0340,Payments,dormant,medium,Last login 141 days ago,"Disable, or get owner justification; flag for the next access review."
+E0341,VPN,dormant,medium,Last login 330 days ago,"Disable, or get owner justification; flag for the next access review."
+E0347,Email,dormant,medium,Last login 113 days ago,"Disable, or get owner justification; flag for the next access review."
+E0354,CRM,dormant,medium,Last login 113 days ago,"Disable, or get owner justification; flag for the next access review."
+E0360,ERP,dormant,medium,Last login 268 days ago,"Disable, or get owner justification; flag for the next access review."
+E0361,CRM,dormant,medium,Last login 374 days ago,"Disable, or get owner justification; flag for the next access review."
+E0366,VPN,dormant,medium,Last login 355 days ago,"Disable, or get owner justification; flag for the next access review."
+E0376,CRM,dormant,medium,Last login 399 days ago,"Disable, or get owner justification; flag for the next access review."
+E0377,VPN,dormant,medium,Last login 391 days ago,"Disable, or get owner justification; flag for the next access review."
+E0378,Email,dormant,medium,Last login 224 days ago,"Disable, or get owner justification; flag for the next access review."
+E0382,VPN,dormant,medium,Last login 232 days ago,"Disable, or get owner justification; flag for the next access review."
+E0393,Payments,dormant,medium,Last login 320 days ago,"Disable, or get owner justification; flag for the next access review."
+E0403,ERP,dormant,medium,Last login 388 days ago,"Disable, or get owner justification; flag for the next access review."
+E0405,ERP,dormant,medium,Last login 345 days ago,"Disable, or get owner justification; flag for the next access review."
+E0439,VPN,dormant,medium,Last login 292 days ago,"Disable, or get owner justification; flag for the next access review."
+E0446,CRM,dormant,medium,Last login 323 days ago,"Disable, or get owner justification; flag for the next access review."
+E0454,ERP,dormant,medium,Last login 186 days ago,"Disable, or get owner justification; flag for the next access review."
+E0455,Email,dormant,medium,Last login 379 days ago,"Disable, or get owner justification; flag for the next access review."
+E0470,VPN,dormant,medium,Last login 190 days ago,"Disable, or get owner justification; flag for the next access review."
+E0475,ERP,dormant,medium,Last login 118 days ago,"Disable, or get owner justification; flag for the next access review."
+E0480,Email,dormant,medium,Last login 378 days ago,"Disable, or get owner justification; flag for the next access review."
+E0482,Payments,dormant,medium,Last login 328 days ago,"Disable, or get owner justification; flag for the next access review."
+E0486,ERP,dormant,medium,Last login 302 days ago,"Disable, or get owner justification; flag for the next access review."
+E0493,Email,dormant,medium,Last login 149 days ago,"Disable, or get owner justification; flag for the next access review."

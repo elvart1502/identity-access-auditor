@@ -1,0 +1,34 @@
+user_id,app,rule,severity,detail,recommended_action,approved_by,reason,expires_on
+E0028,CRM,dormant,medium,Last login 150 days ago,"Disable, or get owner justification; flag for the next access review.",HR and manager,"Approved extended leave, returns in 2027",2027-06-30
+E0028,Email,dormant,medium,Last login 150 days ago,"Disable, or get owner justification; flag for the next access review.",HR and manager,"Approved extended leave, returns in 2027",2027-06-30
+E0041,ERP,dormant,medium,Last login 150 days ago,"Disable, or get owner justification; flag for the next access review.",HR and manager,"Approved extended leave, returns in 2027",2027-06-30
+E0041,CRM,dormant,medium,Last login 150 days ago,"Disable, or get owner justification; flag for the next access review.",HR and manager,"Approved extended leave, returns in 2027",2027-06-30
+E0041,VPN,dormant,medium,Last login 150 days ago,"Disable, or get owner justification; flag for the next access review.",HR and manager,"Approved extended leave, returns in 2027",2027-06-30
+E0041,Email,dormant,medium,Last login 150 days ago,"Disable, or get owner justification; flag for the next access review.",HR and manager,"Approved extended leave, returns in 2027",2027-06-30
+E0059,Payments,dormant,medium,Last login 150 days ago,"Disable, or get owner justification; flag for the next access review.",HR and manager,"Approved extended leave, returns in 2027",2027-06-30
+E0059,CRM,dormant,medium,Last login 150 days ago,"Disable, or get owner justification; flag for the next access review.",HR and manager,"Approved extended leave, returns in 2027",2027-06-30
+E0059,Email,dormant,medium,Last login 150 days ago,"Disable, or get owner justification; flag for the next access review.",HR and manager,"Approved extended leave, returns in 2027",2027-06-30
+E0059,VPN,dormant,medium,Last login 150 days ago,"Disable, or get owner justification; flag for the next access review.",HR and manager,"Approved extended leave, returns in 2027",2027-06-30
+E0155,ERP,dormant,medium,Last login 150 days ago,"Disable, or get owner justification; flag for the next access review.",HR and manager,"Approved extended leave, returns in 2027",2027-06-30
+E0155,Payments,dormant,medium,Last login 150 days ago,"Disable, or get owner justification; flag for the next access review.",HR and manager,"Approved extended leave, returns in 2027",2027-06-30
+E0155,CRM,dormant,medium,Last login 150 days ago,"Disable, or get owner justification; flag for the next access review.",HR and manager,"Approved extended leave, returns in 2027",2027-06-30
+E0365,VPN,dormant,medium,Last login 150 days ago,"Disable, or get owner justification; flag for the next access review.",HR and manager,"Approved extended leave, returns in 2027",2027-06-30
+E0365,Payments,dormant,medium,Last login 150 days ago,"Disable, or get owner justification; flag for the next access review.",HR and manager,"Approved extended leave, returns in 2027",2027-06-30
+E0365,Email,dormant,medium,Last login 150 days ago,"Disable, or get owner justification; flag for the next access review.",HR and manager,"Approved extended leave, returns in 2027",2027-06-30
+E0130,AdminConsole,excess_admin,high,Admin role in Operations,Confirm the business need for admin rights outside IT; downgrade if unjustified.,CIO,Temporary admin for system migration,2027-03-31
+E0152,AdminConsole,excess_admin,high,Admin role in Finance,Confirm the business need for admin rights outside IT; downgrade if unjustified.,CIO,Temporary admin for system migration,2027-03-31
+E0323,AdminConsole,excess_admin,high,Admin role in Sales,Confirm the business need for admin rights outside IT; downgrade if unjustified.,CIO,Temporary admin for system migration,2027-03-31
+svc_batch_01,ERP,orphan,high,No matching HR record,Confirm owner; disable the account if there is no active business need.,IT Operations,Service account for nightly batch jobs,2027-06-30
+svc_batch_02,ERP,orphan,high,No matching HR record,Confirm owner; disable the account if there is no active business need.,IT Operations,Service account for nightly batch jobs,2027-06-30
+svc_batch_03,ERP,orphan,high,No matching HR record,Confirm owner; disable the account if there is no active business need.,IT Operations,Service account for nightly batch jobs,2027-06-30
+svc_batch_04,ERP,orphan,high,No matching HR record,Confirm owner; disable the account if there is no active business need.,IT Operations,Service account for nightly batch jobs,2027-06-30
+svc_batch_05,ERP,orphan,high,No matching HR record,Confirm owner; disable the account if there is no active business need.,IT Operations,Service account for nightly batch jobs,2027-06-30
+svc_batch_06,ERP,orphan,high,No matching HR record,Confirm owner; disable the account if there is no active business need.,IT Operations,Service account for nightly batch jobs,2027-06-30
+svc_batch_07,ERP,orphan,high,No matching HR record,Confirm owner; disable the account if there is no active business need.,IT Operations,Service account for nightly batch jobs,2027-06-30
+svc_batch_08,ERP,orphan,high,No matching HR record,Confirm owner; disable the account if there is no active business need.,IT Operations,Service account for nightly batch jobs,2027-06-30
+svc_batch_09,ERP,orphan,high,No matching HR record,Confirm owner; disable the account if there is no active business need.,IT Operations,Service account for nightly batch jobs,2027-06-30
+svc_batch_10,ERP,orphan,high,No matching HR record,Confirm owner; disable the account if there is no active business need.,IT Operations,Service account for nightly batch jobs,2027-06-30
+E0066,Payments,sod_conflict,high,Holds both Vendor_Create and Payment_Approve,Remove one conflicting role or add a documented compensating control.,Controller,Compensating control: dual approval over $10k,2027-06-30
+E0182,Payments,sod_conflict,high,Holds both Vendor_Create and Payment_Approve,Remove one conflicting role or add a documented compensating control.,Controller,Compensating control: dual approval over $10k,2027-06-30
+E0249,Payments,sod_conflict,high,Holds both Vendor_Create and Payment_Approve,Remove one conflicting role or add a documented compensating control.,Controller,Compensating control: dual approval over $10k,2027-06-30
+E0255,Payments,sod_conflict,high,Holds both Vendor_Create and Payment_Approve,Remove one conflicting role or add a documented compensating control.,Controller,Compensating control: dual approval over $10k,2027-06-30
